@@ -1,4 +1,4 @@
-**Câu hỏi:**  Em chào bác sĩ. Em đang tính đi nâng ngực cải thiện vòng 1 của mình.  Nhưng em vẫn còn rất băn khoăn không biết[nâng ngực nội soi có ảnh hưởng gì] (https://medium.com/@marketing.ngomonghung/nang-nguc-noi-soi-co-anh-huong-gi-e51b1b8923d4)![](http://ngomonghung.vn/wp-content/themes/Newspaper/images/dauhoi.gif) không, nhất là cảm giác ở ngực, sức khỏe rồi khả năng sinh em bé về  sau đó ạ. Mong bác sĩ tư vấn giúp em. Em xin cảm ơn ạ. (Thiên Ngân — Cà  Mau)
+**Câu hỏi:**  Em chào bác sĩ. Em đang tính đi nâng ngực cải thiện vòng 1 của mình.  Nhưng em vẫn còn rất băn khoăn không biết [nâng ngực nội soi có ảnh hưởng gì](https://medium.com/@marketing.ngomonghung/nang-nguc-noi-soi-co-anh-huong-gi-e51b1b8923d4)![](http://ngomonghung.vn/wp-content/themes/Newspaper/images/dauhoi.gif) không, nhất là cảm giác ở ngực, sức khỏe rồi khả năng sinh em bé về  sau đó ạ. Mong bác sĩ tư vấn giúp em. Em xin cảm ơn ạ. (Thiên Ngân — Cà  Mau)
 
 Trả lời**:Chào bạn Thiên Ngân.
 
